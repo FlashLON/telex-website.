@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TeleX | Distance Is Nothing</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@200;400;700&display=swap" rel="stylesheet">
+    <!-- הוספת סמלים (Icons) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background-color: #050014;
+            background-image: radial-gradient(circle at top, #1a0b2e 0%, #050014 70%);
+            color: white;
+            scroll-behavior: smooth;
+            overflow-x: hidden;
+        }
+        .text-glow {
+            text-shadow: 0 0 15px rgba(255, 255, 255, 0.8);
+        }
+        .neon-text-pink {
+            color: #ff2a85;
+            text-shadow: 0 0 10px #ff2a85, 0 0 20px #ff2a85;
+        }
+        .neon-text-blue {
+            color: #00f0ff;
+            text-shadow: 0 0 10px #00f0ff, 0 0 20px #00f0ff;
+        }
+        .btn-neon {
+            background: transparent;
+            border: 2px solid #00f0ff;
+            color: #00f0ff;
+            box-shadow: 0 0 10px #00f0ff, inset 0 0 10px #00f0ff;
+            transition: all 0.3s ease;
+        }
+        .btn-neon:hover {
+            background: #00f0ff;
+            color: #000;
+            box-shadow: 0 0 20px #00f0ff, inset 0 0 20px #00f0ff;
+        }
+        .btn-neon-pink {
+            background: transparent;
+            border: 2px solid #ff2a85;
+            color: #ff2a85;
+            box-shadow: 0 0 10px #ff2a85, inset 0 0 10px #ff2a85;
+            transition: all 0.3s ease;
+        }
+        .btn-neon-pink:hover {
+            background: #ff2a85;
+            color: #fff;
+            box-shadow: 0 0 20px #ff2a85, inset 0 0 20px #ff2a85;
+        }
+        .glass-panel {
+            background: rgba(255, 255, 255, 0.03);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+        }
+        
+        /* אנימציות גלילה */
+        .reveal {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.8s ease-out;
+        }
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        
+        /* זוהר לוידאו */
+        .video-glow {
+            box-shadow: 0 0 30px rgba(0, 240, 255, 0.2), 0 0 50px rgba(255, 42, 133, 0.2);
+        }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col relative">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full top-0 z-50 glass-panel py-4 px-8 flex justify-between items-center transition-all duration-300" id="navbar">
+        <div class="text-4xl font-light tracking-widest cursor-pointer" onclick="window.scrollTo(0,0)">
+            <span style="color: #ff2a85;">T</span>ele<span style="color: #00f0ff;">X</span>
+        </div>
+        <div class="hidden md:flex space-x-8 text-sm uppercase tracking-widest text-gray-400">
+            <a href="#vision" class="hover:text-white transition">The Vision</a>
+            <a href="#features" class="hover:text-white transition">Features</a>
+            <a href="#specs" class="hover:text-white transition">Specs</a>
+        </div>
+        <a href="#buy" class="btn-neon px-6 py-2 rounded-full font-bold uppercase tracking-wide text-sm">
+            Get Yours
+        </a>
+    </nav>
+
+    <!-- Hero Section -->
+    <main class="flex-grow flex flex-col items-center justify-center text-center px-4 pt-40 pb-20 relative overflow-hidden min-h-screen">
+        <!-- Decorative neon elements -->
+        <div class="absolute top-1/2 left-0 w-1/3 h-1 bg-pink-500 blur-[50px] transform -translate-y-1/2 opacity-60"></div>
+        <div class="absolute top-1/2 right-0 w-1/3 h-1 bg-cyan-400 blur-[50px] transform -translate-y-1/2 opacity-60"></div>
+        <div class="absolute top-1/4 left-1/4 w-32 h-32 bg-pink-600 rounded-full blur-[100px] opacity-40 animate-pulse"></div>
+        <div class="absolute bottom-1/4 right-1/4 w-32 h-32 bg-cyan-600 rounded-full blur-[100px] opacity-40 animate-pulse" style="animation-delay: 1s;"></div>
+
+        <div class="reveal active z-10">
+            <h1 class="text-6xl md:text-8xl font-bold mb-6 text-glow tracking-tight">
+                Distance Is <br/><span class="neon-text-blue">Nothing.</span>
+            </h1>
+            <p class="text-2xl md:text-4xl font-light mb-8">
+                Exchange instantly. <span class="neon-text-pink">Anywhere.</span>
+            </p>
+            
+            <div class="flex flex-col sm:flex-row gap-4 justify-center mt-10">
+                <a href="#buy" class="btn-neon px-10 py-4 rounded-full text-lg font-bold uppercase tracking-wider">
+                    Start Exchanging
+                </a>
+                <a href="#vision" class="btn-neon-pink px-10 py-4 rounded-full text-lg font-bold uppercase tracking-wider flex items-center justify-center gap-2">
+                    <i class="fas fa-play"></i> Watch Video
+                </a>
+            </div>
+        </div>
+    </main>
+
+    <!-- Video Section -->
+    <section id="vision" class="py-24 px-4 relative z-10">
+        <div class="max-w-5xl mx-auto reveal">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-5xl font-bold mb-4">See It In <span class="neon-text-pink">Action</span></h2>
+                <p class="text-gray-400 text-lg">Every day, distance steals our time. We are taking it back.</p>
+            </div>
+            
+            <!-- Video Player -->
+            <div class="relative rounded-3xl overflow-hidden video-glow border border-gray-800 bg-black">
+                <!-- 
+                  כאן תשים את קובץ הוידאו שלך!
+                  כשתעלה ל-GitHub, שים את הוידאו באותה תיקייה וקרא לו promo.mp4, 
+                  ואז שנה את ה-src כאן ל- src="promo.mp4"
+                -->
+                <video controls class="w-full h-auto aspect-video object-cover" poster="https://images.unsplash.com/photo-1451187580459-43490279c0fa?q=80&w=2072&auto=format&fit=crop">
+                    <source src="promo.mp4" type="video/mp4">
+                    Your browser does not support the video tag.
+                </video>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Grid -->
+    <section id="features" class="py-20 px-4 relative z-10 bg-black/40">
+        <div class="max-w-6xl mx-auto">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="glass-panel p-8 rounded-3xl text-center transition duration-500 transform hover:-translate-y-3 hover:border-pink-500/50 reveal group">
+                    <div class="text-4xl text-pink-500 mb-4 group-hover:scale-110 transition duration-300"><i class="fas fa-bolt"></i></div>
+                    <h3 class="text-xl font-bold neon-text-pink mb-2">No Delays</h3>
+                    <p class="text-sm text-gray-400">Arrive at your destination in exactly 0.04 seconds. Fast & Instant.</p>
+                </div>
+                <div class="glass-panel p-8 rounded-3xl text-center transition duration-500 transform hover:-translate-y-3 hover:border-cyan-500/50 reveal delay-100 group">
+                    <div class="text-4xl text-cyan-400 mb-4 group-hover:scale-110 transition duration-300"><i class="fas fa-globe"></i></div>
+                    <h3 class="text-xl font-bold neon-text-blue mb-2">No Barriers</h3>
+                    <p class="text-sm text-gray-400">From New York to Tokyo without passports or airports. Seamless & Global.</p>
+                </div>
+                <div class="glass-panel p-8 rounded-3xl text-center transition duration-500 transform hover:-translate-y-3 hover:border-pink-500/50 reveal delay-200 group">
+                    <div class="text-4xl text-pink-500 mb-4 group-hover:scale-110 transition duration-300"><i class="fas fa-infinity"></i></div>
+                    <h3 class="text-xl font-bold neon-text-pink mb-2">No Limits</h3>
+                    <p class="text-sm text-gray-400">Next-Gen quantum mapping allows transport of any mass.</p>
+                </div>
+                <div class="glass-panel p-8 rounded-3xl text-center transition duration-500 transform hover:-translate-y-3 hover:border-cyan-500/50 reveal delay-300 group">
+                    <div class="text-4xl text-cyan-400 mb-4 group-hover:scale-110 transition duration-300"><i class="fas fa-shield-alt"></i></div>
+                    <h3 class="text-xl font-bold neon-text-blue mb-2">100% Secure</h3>
+                    <p class="text-sm text-gray-400">End-to-end atomic encryption ensures you arrive exactly as you left.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tech Specs Section (NEW) -->
+    <section id="specs" class="py-24 px-4 relative z-10">
+        <div class="max-w-4xl mx-auto reveal">
+            <h2 class="text-3xl md:text-5xl font-bold mb-12 text-center">Tech <span class="neon-text-blue">Specs</span></h2>
+            
+            <div class="glass-panel rounded-3xl overflow-hidden">
+                <div class="flex flex-col md:flex-row border-b border-gray-800">
+                    <div class="p-8 md:w-1/3 bg-white/5 font-bold text-pink-500">Max Range</div>
+                    <div class="p-8 md:w-2/3 text-gray-300">Global (Earth Surface & Orbital Stations up to 400km)</div>
+                </div>
+                <div class="flex flex-col md:flex-row border-b border-gray-800">
+                    <div class="p-8 md:w-1/3 bg-white/5 font-bold text-cyan-400">Energy Source</div>
+                    <div class="p-8 md:w-2/3 text-gray-300">TeleX Core™ (Self-sustaining Quantum Battery - 50 Year Lifespan)</div>
+                </div>
+                <div class="flex flex-col md:flex-row border-b border-gray-800">
+                    <div class="p-8 md:w-1/3 bg-white/5 font-bold text-pink-500">Capacity</div>
+                    <div class="p-8 md:w-2/3 text-gray-300">Up to 4 Humans or 800kg of Cargo per jump</div>
+                </div>
+                <div class="flex flex-col md:flex-row">
+                    <div class="p-8 md:w-1/3 bg-white/5 font-bold text-cyan-400">Safety Rating</div>
+                    <div class="p-8 md:w-2/3 text-gray-300">Class 1 ISO-Quantum Certified (0.0000001% Margin of Error)</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section id="buy" class="py-32 px-4 text-center relative z-10">
+        <div class="absolute inset-0 bg-gradient-to-t from-[#ff2a85]/10 to-transparent pointer-events-none"></div>
+        
+        <div class="reveal">
+            <h2 class="text-4xl md:text-6xl font-bold mb-6 text-glow">Ready to Skip the Commute?</h2>
+            <p class="text-xl mb-12 text-gray-400 max-w-2xl mx-auto">Join the revolution. The first 10,000 pre-orders receive priority installation.</p>
+            
+            <div class="max-w-md mx-auto glass-panel p-10 rounded-[2rem] border-t-2 border-cyan-400 relative overflow-hidden group">
+                <div class="absolute inset-0 bg-gradient-to-b from-cyan-400/10 to-transparent opacity-0 group-hover:opacity-100 transition duration-500"></div>
+                
+                <h3 class="text-4xl font-light tracking-widest mb-2 relative z-10"><span style="color: #ff2a85;">T</span>ele<span style="color: #00f0ff;">X</span> <span class="font-bold">Pro</span></h3>
+                <div class="text-5xl font-bold mb-6 relative z-10">$49,999</div>
+                
+                <ul class="text-left text-gray-400 mb-8 space-y-3 relative z-10">
+                    <li><i class="fas fa-check text-cyan-400 mr-2"></i> Free Home Installation</li>
+                    <li><i class="fas fa-check text-cyan-400 mr-2"></i> 24/7 Quantum Support</li>
+                    <li><i class="fas fa-check text-cyan-400 mr-2"></i> 10-Year Warranty</li>
+                </ul>
+
+                <button onclick="handleOrder()" class="relative z-10 w-full bg-white text-black hover:bg-gray-200 font-bold py-4 px-4 rounded-full transition-all transform hover:scale-105 shadow-[0_0_20px_rgba(255,255,255,0.5)] text-lg">
+                    Pre-Order Now
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="text-center py-10 border-t border-white/10 text-gray-500 text-sm bg-black/60 relative z-10">
+        <div class="flex justify-center space-x-6 mb-6">
+            <a href="#" class="hover:text-cyan-400 transition text-xl"><i class="fab fa-twitter"></i></a>
+            <a href="#" class="hover:text-pink-500 transition text-xl"><i class="fab fa-instagram"></i></a>
+            <a href="#" class="hover:text-cyan-400 transition text-xl"><i class="fab fa-youtube"></i></a>
+        </div>
+        <p>&copy; 2026 TeleX Corporation. All rights reserved.</p>
+        <p class="mt-2 text-xs opacity-50">Created for English Advertising Project</p>
+    </footer>
+
+    <!-- Success Message Modal -->
+    <div id="success-modal" class="fixed inset-0 flex items-center justify-center z-[100] hidden bg-black/90 backdrop-blur-md transition-opacity duration-300 opacity-0 pointer-events-none">
+        <div class="glass-panel p-12 rounded-3xl text-center border border-pink-500 shadow-[0_0_50px_rgba(255,42,133,0.4)] transform scale-95 transition-transform duration-300" id="modal-content">
+            <div class="text-6xl mb-6 animate-bounce">🌌</div>
+            <h2 class="text-4xl font-bold neon-text-pink mb-4">Order Confirmed!</h2>
+            <p class="text-gray-200 text-xl max-w-sm mx-auto">Welcome to the future of transportation.</p>
+            <p class="text-cyan-400 font-mono text-sm mt-6 border border-cyan-400/30 bg-cyan-400/10 py-2 px-4 rounded-lg inline-block">
+                INITIATING TELEPORTATION SEQUENCE...
+            </p>
+        </div>
+    </div>
+
+    <script>
+        // אנימציות בעת גלילה
+        function reveal() {
+            var reveals = document.querySelectorAll(".reveal");
+            for (var i = 0; i < reveals.length; i++) {
+                var windowHeight = window.innerHeight;
+                var elementTop = reveals[i].getBoundingClientRect().top;
+                var elementVisible = 100;
+                if (elementTop < windowHeight - elementVisible) {
+                    reveals[i].classList.add("active");
+                }
+            }
+        }
+        window.addEventListener("scroll", reveal);
+        reveal(); // Trigger on load
+
+        // אפקט שינוי צבע לתפריט העליון בגלילה
+        window.addEventListener("scroll", function() {
+            var navbar = document.getElementById("navbar");
+            if (window.scrollY > 50) {
+                navbar.classList.add("bg-black/80");
+            } else {
+                navbar.classList.remove("bg-black/80");
+            }
+        });
+
+        // טיפול בלחיצה על הזמנה
+        function handleOrder() {
+            const modal = document.getElementById('success-modal');
+            const modalContent = document.getElementById('modal-content');
+            
+            modal.classList.remove('hidden');
+            setTimeout(() => {
+                modal.classList.remove('opacity-0', 'pointer-events-none');
+                modalContent.classList.remove('scale-95');
+                modalContent.classList.add('scale-100');
+            }, 10);
+
+            setTimeout(() => {
+                modal.classList.add('opacity-0', 'pointer-events-none');
+                modalContent.classList.remove('scale-100');
+                modalContent.classList.add('scale-95');
+                setTimeout(() => { modal.classList.add('hidden'); }, 300);
+            }, 4500);
+        }
+    </script>
+</body>
+</html>
